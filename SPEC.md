@@ -30,11 +30,14 @@ projects/ai-solution/
 ├── AGENTS.md               # 极简开发红线与全局实目录同步门禁
 ├── LOG.md                  # 迭代决策与 BadCase 复盘日志
 ├── RESEARCH.md             # 早期竞品切面调研
-├── README.md               # 项目门面与安装/评测说明
-├── skill/                  # 标准 Skill 分发目录（与全局实目录 SHA256 一致）
-│   ├── SKILL.md            # 精简 3 步社区验真与决策协议
-│   └── references/
-│       └── sources.md      # 两层信源规范（7 核心讨论场 + 二次到达/Context7）
+├── LICENSE                 # MIT 开源协议
+├── README.md               # 英文主门面
+├── README_zh.md            # 中文完整文档
+├── skills/                 # 符合 skills.sh 标准的分发目录（与全局实目录 SHA256 一致）
+│   └── ai-solution/
+│       ├── SKILL.md        # 精简 3 步社区验真与决策协议
+│       └── references/
+│           └── sources.md  # 两层信源规范（7 核心讨论场 + 二次到达/Context7）
 └── evals/
     ├── cases-v2.md         # 6 道 2026 大白话实战考题 + 三组控制变量 + D1–D4 断言
     ├── results-v2.md       # 三组对照（裸提问/加社区/ai-solution）正反双盲评测报告

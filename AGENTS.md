@@ -12,6 +12,6 @@
 4. **绝不编造**：所有信源案例、仓库名、踩坑记录和 Eval 对比结果必须来自真实检索与实测，严禁脑补。
 
 ## 自验证与复利规则（Boris 原则）
-- 每次修改 `skill/SKILL.md` 前先给简短 Plan，确认后再落盘。
-- 每次修改 `skill/` 后必须同步复制到全局实目录 `~/.gemini/config/skills/ai-solution`（Windows 勿用 Junction，实测新会话无法识别）并校验 SHA256 一致，再对照 `SPEC.md` 第 6 节抽测确认行为符合预期。
+- 每次修改 `skills/ai-solution/SKILL.md` 前先给简短 Plan，确认后再落盘。
+- 每次修改 `skills/ai-solution/` 后必须同步复制到全局实目录 `~/.gemini/config/skills/ai-solution`（Windows 勿用 Junction，实测新会话无法识别）并校验 SHA256 一致，再对照 `SPEC.md` 抽测确认行为符合预期。
 - 一旦发现 AI 执行偷懒、搜偏或输出注水（BadCase），必须同步记录进 `LOG.md`，并反哺精炼 `SKILL.md` 或新增一条 Eval 考题防止复发。

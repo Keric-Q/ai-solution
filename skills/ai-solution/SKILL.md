@@ -1,6 +1,7 @@
 ---
 name: ai-solution
 description: 仅在用户显式调用 ai-solution（或明确指定按该协议检索社区大神解法）时激活；聚焦 AI、技术、软硬件实操与工程方法论的具体难题，通过检索一轮高信噪比核心社区已验证解法与二次核验（含 Context7），防重复造轮子、破除时效与单源盲从。
+license: MIT
 ---
 
 # ai-solution · 社区已验证解法检索与决策协议
